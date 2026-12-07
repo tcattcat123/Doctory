@@ -1,0 +1,6 @@
+{
+  "name": "Medicall",
+  "description": "Лента врачей в формате Reels — знакомство с дерматологом и косметологом за 7 минут бесплатно.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
